@@ -50,7 +50,7 @@ uvicorn main:app --reload
 
 ```bash
 docker build -t scanner-service .
-docker run -p 8000:8000 --env-file .env scanner-service
+docker run -p 8001:8001 --env-file .env scanner-service
 ```
 
 ## Architecture
