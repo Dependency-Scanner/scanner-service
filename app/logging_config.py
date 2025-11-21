@@ -6,7 +6,6 @@ import logging_loki
 
 from datetime import datetime
 from logging import Formatter, StreamHandler
-from typing import Any
 
 class ISTFormatter(Formatter):
     """Custom formatter that uses IST timezone"""
